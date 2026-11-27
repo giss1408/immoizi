@@ -33,7 +33,7 @@ dependencies:
 
   cupertino_icons: ^1.0.8
   immoizi_core:
-    path: ../immoizi-core
+    path: ../../packages/immoizi_core
   file_picker: ^8.1.7
   http: ^1.2.2
   http_parser: ^4.0.2

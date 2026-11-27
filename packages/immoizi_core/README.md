@@ -1,6 +1,6 @@
 # Immoizi Core
 
-Shared Flutter package used by `immoizi-AppManager` and `immoizi-App-user-tenant`.
+Shared Flutter package used by `apps/manager` and `apps/tenant`.
 
 ## Contents
 
@@ -12,12 +12,12 @@ Shared Flutter package used by `immoizi-AppManager` and `immoizi-App-user-tenant
 
 ## Usage
 
-The apps depend on it by path, so this folder must sit next to them:
+The apps depend on it by path:
 
 ```yaml
 dependencies:
   immoizi_core:
-    path: ../immoizi-core
+    path: ../../packages/immoizi_core
 ```
 
 ```bash

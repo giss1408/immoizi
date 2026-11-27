@@ -33,7 +33,7 @@ dependencies:
 
   cupertino_icons: ^1.0.8
   immoizi_core:
-    path: ../immoizi-core
+    path: ../../packages/immoizi_core
 
 dev_dependencies:
   flutter_test:

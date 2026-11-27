@@ -12,15 +12,12 @@ Flutter mobile frontend for real-estate seekers and tenants.
 
 ## Run
 
-Shared code lives in the sibling [`immoizi-core`](https://github.com/giss1408/immoizi-core) package (path dependency `../immoizi-core`), so clone it next to this repo:
+Shared code lives in [`packages/immoizi_core`](../../packages/immoizi_core) (path dependency `../../packages/immoizi_core`).
+
+From the repository root:
 
 ```bash
-git clone https://github.com/giss1408/immoizi-core.git
-git clone https://github.com/giss1408/immoizi-App-user-tenant.git
-cd immoizi-App-user-tenant
-```
-
-```bash
+cd apps/tenant
 flutter pub get
 flutter run
 ```

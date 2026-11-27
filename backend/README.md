@@ -51,7 +51,7 @@ Clients can send the `Accept-Language` HTTP header, for example `fr` or `en`, or
 
 ## Deploy on Render
 
-The repository contains a Render Blueprint (`render.yaml`) that creates the
+The repository root contains a Render Blueprint (`render.yaml`, `rootDir: backend`) that creates the
 `immoizi-backend` web service (free plan, Frankfurt), built with `build.sh`
 (install, `collectstatic`, `migrate`, optional demo seed) and served by gunicorn.
 It uses an existing PostgreSQL database that you provide through `DATABASE_URL`.
